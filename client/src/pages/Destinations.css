@@ -1,0 +1,275 @@
+/* Background for the whole destinations page */
+.destinations-container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 30px 20px 40px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  color: white;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(0, 100, 200, 0.1);
+  justify-content: center;
+}
+
+/* Add Destination Form */
+.add-destination-form {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  color: white;
+  padding: 20px 70px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.add-destination-form h2 {
+  color: #004466;
+  margin-bottom: 20px;
+  font-weight: 700;
+  font-size: 1.8rem;
+  text-align: center;
+  width: 100%;
+}
+
+/* Inputs and Textarea */
+.add-destination-form input,
+.add-destination-form textarea {
+  flex: 1;
+  width: auto;
+  min-width: 180px;
+  padding: 10px 20px;
+  border: 1.7px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+  font-family: inherit;
+  resize: vertical;
+  margin-bottom: 0;
+}
+
+/* Focus State */
+.add-destination-form input:focus,
+.add-destination-form textarea:focus {
+  border-color: #011d32;
+  outline: none;
+}
+
+/* Submit Button */
+.add-destination-form button {
+  flex: 1;
+  width: auto;
+  min-width: 140px;
+  padding: 14px 20px;
+  background-color: #0077cc;
+  color: white;
+  font-weight: 700;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  user-select: none;
+  margin: 0;
+}
+
+.add-destination-form button:hover {
+  background-color: #005fa3;
+  box-shadow: 0 5px 18px rgba(0, 95, 163, 0.4);
+}
+
+/* Destination Cards */
+.destination-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.destination-card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  color: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  position: relative;
+}
+
+.destination-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+}
+
+.destination-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-bottom: 2px solid #0077cc;
+  transition: filter 0.3s ease;
+}
+
+.destination-card:hover img {
+  filter: brightness(0.9);
+}
+
+.card-content {
+  padding: 18px 20px;
+  flex-grow: 1;
+}
+
+.destination-card h3 {
+  margin: 0 0 10px 0;
+  color: #004466;
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.destination-card p {
+  font-size: 0.9rem;
+  color: #555555;
+  line-height: 1.4;
+  height: 60px;
+  text-overflow: ellipsis;
+
+}
+
+.card-buttons {
+  display: flex;
+  justify-content: space-between;
+  padding: 100px 20px 20px 20px;
+  gap: 10px;
+}
+
+.card-buttons button {
+  flex: 1;
+  padding: 10px 0;
+  
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  user-select: none;
+}
+
+.card-buttons button:first-child {
+  background-color: #cc0000;
+  color: white;
+}
+
+.card-buttons button:first-child:hover {
+  background-color: #a30000;
+  box-shadow: 0 4px 12px rgba(163, 0, 0, 0.4);
+}
+
+.card-buttons button:last-child {
+  background-color: #0077cc;
+  color: white;
+}
+
+.card-buttons button:last-child:hover {
+  background-color: #005fa3;
+  box-shadow: 0 4px 12px rgba(0, 95, 163, 0.4);
+}
+
+/* Tooltip on buttons */
+.card-buttons button:hover::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-6px);
+  background: #333;
+  color: white;
+  padding: 6px 10px;
+  font-size: 0.75rem;
+  border-radius: 5px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  opacity: 1;
+  z-index: 10;
+}
+
+.dashboard-card ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.dashboard-card li {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.dashboard-card li h4 {
+  margin: 0 0 5px 0;
+  color: #0077cc;
+}
+
+
+/* Responsive Improvements */
+@media (max-width: 768px) {
+  .add-destination-form {
+    flex-direction: column;
+  }
+
+  .add-destination-form input,
+  .add-destination-form textarea,
+  .add-destination-form button {
+    width: 100%;
+    margin-bottom: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .destination-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .destination-card p {
+    height: auto;
+  }
+}
+/* Add these to your existing Destinations.css */
+.card-image-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.favorite-icon-overlay {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 10;
+}
+
+.destination-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}

@@ -1,0 +1,66 @@
+.login-container {
+  max-width: auto;
+  margin: 60px auto;
+  padding: 30px;
+  width: 400px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  color: rgb(8, 8, 8);
+  font-family: Arial, sans-serif;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.login-container form {
+  display: flex;
+  flex-direction: column;
+  width: 390px;
+}
+
+.login-container input {
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.login-container input:focus {
+  border-color: #0077cc;
+  outline: none;
+}
+
+.login-container button {
+  padding: 12px;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-container button:hover {
+  background-color: #005fa3;
+}
+
+.login-error {
+  color: #cc0000;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+.login-container .login-box ::placeholder{
+  color: rgb(255, 255, 255);
+}
